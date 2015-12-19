@@ -6,9 +6,9 @@
 ## Notify
 
 #### on_playlist
-syntax: `on_playlist url`
-default: empty
-context: rtmp, server, application
+- syntax: `on_playlist url`
+- default: empty
+- context: rtmp, server, application 
 
 Set on_playlist callback. In addition to common HTTP callback
 variables it receives the following values:
@@ -21,9 +21,9 @@ Example
     on_playlist http://example.com/on-playlist;
 
 #### notify_send_redirect
-syntax: `notify_send_redirect on|off`
-default: off
-context: rtmp, server, application  
+- syntax: `notify_send_redirect on|off`
+- default: off
+- context: rtmp, server, application  
 
 Enables remote stream redirect by `on_publish` return value.
 New stream name is get through HTTP redirect - `on_publish`
