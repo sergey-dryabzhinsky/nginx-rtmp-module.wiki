@@ -1,6 +1,6 @@
 * [Notify](#notify)
     * [on_playlist](#on_playlist)
-    * [](#on_playlist)
+    * [notify_send_redirect](#notify_send_redirect)
 
 
 ## Notify
