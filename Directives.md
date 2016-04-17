@@ -1049,10 +1049,11 @@ context: rtmp, server, application
 Set update callback. This callback is called with period of 
 `notify_update_timeout`. If a request returns HTTP result other
 than 2xx connection is terminated. This can be used to synchronize
-expired sessions. Two additional arguments `time` and `timestamp` 
-are passed to this handler:
+expired sessions. Three additional arguments `time` and `timestamp` 
+are passed to this handler (as well as the arguments passed to the play notify method):
 * `time` is the number of seconds since play/publish call
 * `timestamp` is RTMP timestamp of the last audio/video packet sent to the client
+* `call` is one of `update_play` for updating a client play status or `update_publish` for updating a publisher status
 
 You can use `timestamp` argument to individually limit playback duration 
 for each user.
