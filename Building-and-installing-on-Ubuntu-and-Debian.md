@@ -20,7 +20,7 @@ Clone nginx-rtmp-module to modules directory:
 
 `vi debian/rules`
 
-Add this to `full_configure_flags` and/or `full_configure_flags`:
+Add this to `common_configure_flags` or `full_configure_flags` and `extras_configure_flags`:
 
 `--add-module=$(MODULESDIR)/nginx-rtmp-module \`
 
