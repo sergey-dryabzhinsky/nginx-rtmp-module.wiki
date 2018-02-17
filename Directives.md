@@ -94,6 +94,7 @@ Table of Contents
     * [hls_fragment_slicing](#hls_fragment_slicing)
     * [hls_variant](#hls_variant)
     * [hls_type](#hls_type)
+    * [hls_datetime](#hls_datetime)
     * [hls_keys](#hls_keys)
     * [hls_key_path](#hls_key_path)
     * [hls_key_url](#hls_key_url)
