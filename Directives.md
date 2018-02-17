@@ -1310,6 +1310,15 @@ is enough for the whole event. Default is `live`;
 
     hls_type event;
 
+
+#### hls_datetime
+Syntax: `has_datetime timestamp|system|none`
+Context: rtmp, server, application
+
+Adds the `X-PROGRAM-DATE-TIME` headers for use in live events. `timestamp` will use the incoming time from RTMP broadcast, while `system` will use current local time on nginx server. Default is `none`.
+
+    hls_datetime system;
+
 #### hls_keys
 Syntax: `hls_keys on|off`  
 Context: rtmp, server, application  
